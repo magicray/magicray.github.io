@@ -125,6 +125,11 @@ def main():
         try:
             assert (all('' != y for y in v.values()))
 
+            for x in v.keys():
+                if type(v[x]) is str:
+                    z = v[x].strip('%').replace(',', '')
+                    v[x] = float(z) if '.' in z else int(z)
+
             tmp[k] = v
         except Exception:
             log('incomplete data : name(%s)', k)
