@@ -138,7 +138,7 @@ def main():
     data = tmp
 
     # Rank on Market Cap - More is better
-    mcap = rank('mar_cap_rs_cr', data)         # Filter out only top 500
+    mcap = rank('rs_cr_mar_cap', data)         # Filter out only top 500
     size_rank = [(mcap[name], name) for name in mcap]
 
     # Divide into two halvs based upon the above factors to discard the tiny companies.
