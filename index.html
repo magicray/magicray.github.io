@@ -161,7 +161,7 @@ function format_data(data, amount) {
 
     for(let i=0; i<data.length; i++) {
         const d = data[i]
-        const cmp = d['cmp_rs']
+        const cmp = d['rs_cmp']
         const qty = amount? Math.ceil(amount/(stock_count*cmp)): ''
 
         const name = d['name'].replaceAll('.', '')
