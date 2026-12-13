@@ -159,6 +159,7 @@ def main():
     sales_growth = rank('sales_growth', data)
     profit_growth = rank('profit_growth', data)
     op_profit_growth = rank('opert_prft_gwth', data)
+    eps_growth = rank('eps_var_3yrs', data)
 
     # Rank on Valuation
     pe = rank('p_e', data, False)
@@ -172,7 +173,7 @@ def main():
         (roe[name] + roce[name] + roic[name] + roa[name]) / 4 +
 
         # Growth
-        (profit_growth[name] + op_profit_growth[name] + sales_growth[name]) / 3 +
+        (profit_growth[name] + op_profit_growth[name] + sales_growth[name] + eps_growth[name]) / 4 +
 
         # Value
         (pe[name] + pb[name] + ev_ebitda[name] + earnings_yield[name]) / 4,
