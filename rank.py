@@ -15,6 +15,7 @@ Return on capital employed > 0 AND
 Sales growth > 0 AND
 Profit growth > 0 AND
 Operating profit growth > 0 AND
+(EPS growth 3Years > 0 OR EPS > EPS last year) AND
 
 Earnings yield > 0 AND
 Price to Earning  > 0 AND
@@ -25,7 +26,7 @@ Net profit > 0 AND
 Sales > Operating profit AND
 Operating profit > Net profit AND
 
-Market Capitalization > 5000
+Market Capitalization > 3000
 """
 
 
