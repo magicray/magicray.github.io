@@ -1224,7 +1224,7 @@
             "cmp_bv": 11.7,
             "earnings_yield": 4.5,
             "ev_ebitda": 20.9,
-            "name": "International Gemological Instit",
+            "name": "International Gemological",
             "opert_prft_gwth": 28,
             "p_e": 30.8,
             "profit_growth": 30,
@@ -3349,7 +3349,7 @@
             "p_e": 24.2,
             "profit_growth": 31,
             "rank": 168,
-            "roa_12m": 11.53,
+            "roa_12m": 11.63,
             "roce": 19,
             "roe": 15,
             "roic": 15,
@@ -10001,7 +10001,7 @@
             "sales_growth": 18
         }
     ],
-    "date": 1797077530,
+    "date": 1797146070,
     "sold": {
         "ASK Automotive": 1793934964,
         "ASM Technologies": 1790212307,
@@ -10034,6 +10034,7 @@
         "HBL Engineering": 1794103552,
         "HCL Technologies": 1791942027,
         "Indian Metals": 1793760983,
+        "International Gemological Instit": 1797146070,
         "JK Tyre & Indust": 1792805040,
         "JSW Cement": 1793934964,
         "Jamna Auto Inds.": 1790659403,
