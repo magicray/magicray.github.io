@@ -2161,24 +2161,6 @@
             "sales_growth": 45
         },
         {
-            "cmp_bv": 4.59,
-            "earnings_yield": 6.51,
-            "eps_var_3yrs": -12,
-            "ev_ebitda": 13.4,
-            "name": "Supreme Petroch.",
-            "opert_prft_gwth": 84,
-            "p_e": 21.8,
-            "profit_growth": 75,
-            "rank": 121,
-            "roa_12m": 9.39,
-            "roce": 19,
-            "roe": 14,
-            "roic": 16,
-            "rs_cmp": 622.0,
-            "rs_cr_mar_cap": 11688,
-            "sales_growth": 20
-        },
-        {
             "cmp_bv": 12.59,
             "earnings_yield": 3.39,
             "eps_var_3yrs": 43,
@@ -2187,7 +2169,7 @@
             "opert_prft_gwth": 41,
             "p_e": 47.8,
             "profit_growth": 75,
-            "rank": 122,
+            "rank": 121,
             "roa_12m": 10,
             "roce": 21,
             "roe": 26,
@@ -2195,6 +2177,24 @@
             "rs_cmp": 2595,
             "rs_cr_mar_cap": 17686,
             "sales_growth": 33
+        },
+        {
+            "cmp_bv": 4.59,
+            "earnings_yield": 6.51,
+            "eps_var_3yrs": -12,
+            "ev_ebitda": 13.4,
+            "name": "Supreme Petroch.",
+            "opert_prft_gwth": 84,
+            "p_e": 21.8,
+            "profit_growth": 75,
+            "rank": 122,
+            "roa_12m": 9.39,
+            "roce": 19,
+            "roe": 14,
+            "roic": 16,
+            "rs_cmp": 622.0,
+            "rs_cr_mar_cap": 11688,
+            "sales_growth": 20
         },
         {
             "cmp_bv": 2.45,
@@ -5725,6 +5725,24 @@
             "sales_growth": 4
         },
         {
+            "cmp_bv": 2.78,
+            "earnings_yield": 5.94,
+            "eps_var_3yrs": -11,
+            "ev_ebitda": 11.3,
+            "name": "IndiGrid Trust",
+            "opert_prft_gwth": 19,
+            "p_e": 31.2,
+            "profit_growth": 110,
+            "rank": 319,
+            "roa_12m": 1.46,
+            "roce": 8,
+            "roe": 7,
+            "roic": 8.65,
+            "rs_cmp": 164.0,
+            "rs_cr_mar_cap": 18657,
+            "sales_growth": 66
+        },
+        {
             "cmp_bv": 2.45,
             "earnings_yield": 4.91,
             "eps_var_3yrs": 48,
@@ -5733,7 +5751,7 @@
             "opert_prft_gwth": 21,
             "p_e": 24.8,
             "profit_growth": 21,
-            "rank": 319,
+            "rank": 320,
             "roa_12m": 9.24,
             "roce": 12,
             "roe": 11,
@@ -5741,24 +5759,6 @@
             "rs_cmp": 412.0,
             "rs_cr_mar_cap": 14811,
             "sales_growth": 12
-        },
-        {
-            "cmp_bv": 2.78,
-            "earnings_yield": 5.94,
-            "eps_var_3yrs": -13,
-            "ev_ebitda": 11.3,
-            "name": "IndiGrid Trust",
-            "opert_prft_gwth": 19,
-            "p_e": 31.2,
-            "profit_growth": 110,
-            "rank": 320,
-            "roa_12m": 1.46,
-            "roce": 8,
-            "roe": 7,
-            "roic": 8.65,
-            "rs_cmp": 164.0,
-            "rs_cr_mar_cap": 18657,
-            "sales_growth": 66
         },
         {
             "cmp_bv": 5.14,
@@ -9001,7 +9001,7 @@
             "sales_growth": 18
         }
     ],
-    "date": 1798241981,
+    "date": 1798327038,
     "sold": {
         "ASK Automotive": 1798070154,
         "Adani Power": 1797148687,
