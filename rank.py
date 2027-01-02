@@ -32,7 +32,7 @@ Market Capitalization > 3000
 
 #growth_screen = ('879125/growth', 'chrdjfpkcw07dhqo4nwfh0yd7g191lxl')
 #quality_screen = ('878969/quality', '7ntrq89s65vvh06jwgewobakgkgr4gvz')
-universe_screen = ('290555/universe', '8hpty53nh4ftdm3pjjpt50pljl5w3bpe')
+universe_screen = ('290555/universe', 'g1t9ulato831yapdpcyttp2x2maqas0d')
 
 
 def download(screen, sessionid):
